@@ -265,7 +265,7 @@
 
 **Blockchain Diagram. Credit: [Hackernoon on Pinterest](https://www.pinterest.com/pin/442830575854162363/)**
 
-[Nigiri](https://github.com/vulpemventures/nigiri/) is a CLI to quickly fire up a a Bitcoin regtest box along with Electrs and Esplora. Includes faucet and push commands.
+[Nigiri](https://github.com/vulpemventures/nigiri/) is a CLI to quickly fire up a Bitcoin regtest box along with Electrs and Esplora. Includes faucet and push commands.
  
 [Nigiri in Travis](https://github.com/vulpemventures/nigiri-travis) -is a Travis template for adding Nigiri to your Travis (or Github Action) pipeline.
 
